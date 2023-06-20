@@ -1,1 +1,1 @@
-Welcome to the DataStructures wiki!
+Welcome to the Home Page!
